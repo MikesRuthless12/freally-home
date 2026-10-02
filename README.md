@@ -7,12 +7,13 @@ eight apps, each linking to its own site at `/freally-<app>/`.
   every string.
 - `home/styles.css`: Flipcopy's design, dark only, with the turning
   "Freally Products" title (a pure-CSS port of the apps' SpinningWordmark).
-- `home/site.js`: the language picker. It lists only the languages that have a
-  catalogue.
-- `home/i18n/en.json`: every key's English, which is what translations are made
-  from. Each translation is `home/i18n/<code>.js`, setting
-  `window.FREALLY_HOME_I18N["<code>"]`; add the code to `AVAILABLE` in
-  `home/site.js` when it lands.
+- `home/site.js`: the language picker, with all eighteen languages.
+- `home/i18n/en.json`: every key's English, a copy of the page's; translations
+  are made from it. Each language is `home/i18n/<code>.json`.
+- `scripts/build-i18n.mjs`: checks every catalogue against `en.json`, and
+  `en.json` against `index.html`, then writes the `home/i18n/<code>.js` the
+  page loads. Run `node scripts/build-i18n.mjs` after changing any string;
+  `--check` only checks.
 
 Published by Freally Bugs' `publish.py`: this repo's `index.html` and `home/`
 go to the root of `mikesruthless12.github.io`, around the product folders.
