@@ -1,0 +1,12 @@
+# LF in the repo and in every checkout: kit/build.mjs writes LF, and its
+# `--check` compares the generated pages byte for byte.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
+*.woff2 binary
+
+# ⛔ The site kit is stored and checked out byte for byte, never converted:
+# kit/manifest.json holds each file's sha256 as it came from Freally Bugs,
+# line endings included, and the build refuses a kit that differs.
+kit/** -text

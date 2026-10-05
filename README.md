@@ -3,20 +3,46 @@
 The main site at **https://freallyproducts.com/**: Freally Products and all
 eight apps, each linking to its own site at `/freally-<app>/`.
 
-- `index.html`: the page. English lives in the HTML, with a `data-i18n` key on
-  every string.
-- `home/styles.css`: Flipcopy's design, dark only, with the turning
-  "Freally Products" title (a pure-CSS port of the apps' SpinningWordmark).
-- `home/site.js`: the language picker, with all eighteen languages.
-- `home/i18n/en.json`: every key's English, a copy of the page's; translations
-  are made from it. Each language is `home/i18n/<code>.json`.
-- `scripts/build-i18n.mjs`: checks every catalogue against `en.json`, and
-  `en.json` against `index.html`, then writes the `home/i18n/<code>.js` the
-  page loads. Run `node scripts/build-i18n.mjs` after changing any string;
-  `--check` only checks.
+It is built on the **Freally site kit**, the same one every product site uses,
+so it looks and behaves like them: Dark Luxury in the Freally lime, dark only,
+a language picker with all eighteen languages, and the turning
+"Freally Products" title (the apps' SpinningWordmark, in pure CSS).
 
-Published by Freally Bugs' `publish.py`: this repo's `index.html` and `home/`
-go to the root of `mikesruthless12.github.io`, around the product folders.
+## What is here
+
+- `site.json`: the site's data: its name, the Freally logo as its icon (the
+  favicon links carry `?v=2`), the two navigation links, the hero's badge,
+  buttons and chips, the price line, the footer's legal line and the English of
+  those strings.
+- `src/index.html`: the page's own words, written with the kit's components
+  (`<kit-hero>` with `<kit-wordmark>`, `<kit-section>`, `<kit-icon>`,
+  `<kit-art>`). English lives here, with a `data-i18n` key on every string.
+- `i18n/<code>.json`: every key's translation, one file per language
+  (17 languages beside English).
+- `kit/`: the site kit, copied whole from `Freally Bugs/site-kit/kit`.
+  ⛔ Never edit it here: the build refuses a kit that differs from its
+  manifest. Change it in Freally Bugs and copy it again with
+  `node "<Freally Bugs>/site-kit/sync-kit.mjs" "<this repo>"`.
+- `favicon.ico`, `favicon-192.png`, `apple-touch-icon.png`, `freally-icon.png`:
+  the Freally logo, copied from `Freally Bugs/site-kit/icons/freally`.
+
+## Building
+
+```sh
+node kit/build.mjs           # writes index.html, i18n/en.json and i18n/<code>.js
+node kit/build.mjs --check   # writes nothing; fails on drift or a missing translation
+```
+
+`index.html`, `i18n/en.json` and `i18n/<code>.js` are generated: never edit
+them. After changing a string in `src/index.html` or `site.json`, run the
+build, then give every new or changed key a real translation in all seventeen
+`i18n/<code>.json` files; `--check` names each one that is missing.
+
+## Publishing
+
+Freally Bugs' `publish.py` publishes what this repo has pushed (its `main`
+branch) to the root of `mikesruthless12.github.io`, around the product
+folders, and puts the Freally logo's icons at the domain root.
 
 The site rules are the same as every Freally site's: dark only, a language
 picker, no downloads before each app's 1.0, and "free today; future versions
