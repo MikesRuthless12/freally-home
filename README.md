@@ -1,7 +1,8 @@
 # Freally Home
 
 The main site at **https://freallyproducts.com/**: Freally Products and all
-eight apps, each linking to its own site at `/freally-<app>/`.
+ten apps, each linking to its own site at `/freally-<app>/` once it is published
+(Handscore's and Takelight's cards link nowhere until then).
 
 It is built on the **Freally site kit**, the same one every product site uses,
 so it looks and behaves like them: Dark Luxury in the Freally lime, dark only,
