@@ -46,7 +46,22 @@ branch) to the root of `mikesruthless12.github.io`, around the product
 folders, and puts the Freally logo's icons at the domain root.
 
 The site rules are the same as every Freally site's: dark only, a language
-picker, no downloads before each app's 1.0, and "free today; future versions
-may be sold", never "free forever".
+picker, and no downloads before each app's 1.0. ⛔ Since 2026-11-30 the
+promise is **free forever, with no ads, and open source** (the owner's word,
+replacing the old "free today; future versions may be sold"). An app is
+called open source only once its repository is public; downloads link to each
+app's GitHub Releases.
 
-© 2026 Mike Weaver. All Rights Reserved.
+## Licence
+
+Copyright (C) 2026 Mike Weaver.
+
+- **Everything here** is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License, version 3 only
+  ([`LICENSE`](LICENSE)). It comes with no warranty.
+- **The fonts** in `kit/fonts/` are under the SIL Open Font License 1.1, with
+  their licence files beside them.
+- **`.claude/skills/frontend-design/`** is a design skill under the Apache
+  License 2.0 (its `LICENSE.txt` is beside it).
+- **The Freally name, logo and icons** identify Freally and are not covered by
+  the GPL. See [`TRADEMARKS.md`](TRADEMARKS.md).
