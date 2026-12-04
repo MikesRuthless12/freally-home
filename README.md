@@ -4,6 +4,9 @@ The main site at **https://freallyproducts.com/**: Freally Products and all
 ten apps, each linking to its own site at `/freally-<app>/` once it is published
 (Handscore's and Takelight's cards link nowhere until then).
 
+**Licence: [AGPL-3.0-only](LICENSE), dual-licensed.** Free for everyone, forever. A closed-source commercial
+licence is available on request: freallyproducts@gmail.com.
+
 It is built on the **Freally site kit**, the same one every product site uses,
 so it looks and behaves like them: Dark Luxury in the Freally lime, dark only,
 a language picker with all eighteen languages, and the turning
@@ -57,11 +60,17 @@ app's GitHub Releases.
 Copyright (C) 2026 Mike Weaver.
 
 - **Everything here** is free software: you can redistribute it and/or modify
-  it under the terms of the GNU General Public License, version 3 only
+  it under the terms of the GNU Affero General Public License, version 3 only
   ([`LICENSE`](LICENSE)). It comes with no warranty.
+- **Dual licensing.** Whoever shares a changed version, or lets people use one over a network, offers them its
+  source under the same licence. For anyone who wants to use it in a closed-source product instead, a
+  commercial licence is available on request from freallyproducts@gmail.com; it covers the author's own work
+  only, never third-party parts or the Freally names and icons. Versions published before 2026-12-04 stay
+  GPL-3.0-only. Code from others can't be merged until a contributor licence agreement exists
+  ([`CONTRIBUTING.md`](CONTRIBUTING.md)).
 - **The fonts** in `kit/fonts/` are under the SIL Open Font License 1.1, with
   their licence files beside them.
 - **`.claude/skills/frontend-design/`** is a design skill under the Apache
   License 2.0 (its `LICENSE.txt` is beside it).
 - **The Freally name, logo and icons** identify Freally and are not covered by
-  the GPL. See [`TRADEMARKS.md`](TRADEMARKS.md).
+  the licence. See [`TRADEMARKS.md`](TRADEMARKS.md).
