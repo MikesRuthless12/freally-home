@@ -55,3 +55,18 @@ GPL-3.0-only until 2026-12-04 (`LICENSE`, `README.md`). Free, forever.
   the OS site's own 18 translations. **Cleared.**
 - **The words that counted the apps** ("ten apps", "six for making music") now say what is there: Freally Wavelyne,
   four apps for the work around it, and Freally OS. Checked against the page itself.
+
+## freallyproducts.com's repository: the former roster's names out of its history (2026-12-05)
+
+- **What was found** (the re-audit of 2026-12-05): the site's repository (`mikesruthless12.github.io`, the
+  publisher's output) held, in old versions only, the names of MIDI Master's former roster of real artists and
+  producers: 133 files, all in the old pages of three retired sites (MIDI Master's 199 file versions, Takelight's
+  94, Unloop's 69). None was on the live site.
+- **What was done, at the owner's word** (*"do the github support request and the site history rewrite now"*):
+  the three folders (`freally-midi-master/`, `freally-takelight/`, `freally-unloop/`) were taken out of every commit
+  with git-filter-repo, after a verified bundle of the whole repository (`_rewrite-backups/2026-12-05/roster-scrub/`,
+  kept on his PC, never published, with the map from old commit ids to new). The live site's files are byte for
+  byte the same (the same tree, `f1b57f8`); 62 commits became 46 (the 16 that only touched those folders fell
+  away); `main` went from `8ed8ca1` to `e0be7a3`, pushed with a lease; the publisher's own clone moved with it.
+- **GitHub Support asked to purge the old commits** (and Capture's and Teleprompt's closed pull requests' old
+  references): sent from his account on 2026-12-05, at his word, the text he read and approved.
