@@ -41,3 +41,17 @@ GPL-3.0-only until 2026-12-04 (`LICENSE`, `README.md`). Free, forever.
 ## The owner's personal addresses out of the history (2026-12-05)
 
 - Rewritten on 2026-12-05 at the owner's word (*"let's go ahead and do the scrub for all my apps that are public ONLY right now for my personal email addresses"*; his rule of that morning: only freallyproducts@gmail.com appears in any repository). The one branch (`main`, 25 commits): the author and committer address that was his GitHub account's personal one (48 entries) is now freallyproducts@gmail.com. The site's published copy, freallyproducts.com's own repository (`mikesruthless12.github.io`, 61 commits, 122 entries), was rewritten the same way the same day. The files of every commit are unchanged; every commit id changed. The old history is kept as a verified bundle on the owner's PC (`_rewrite-backups\2026-12-05\address-scrub\`), never published, with a map from old ids to new. Every local copy on his PC was rewritten the same way and checked to carry no address, so nothing pushed later can bring one back. GitHub may keep the old commits reachable by their exact id for a while; nothing links to them, and there are no forks.
+
+## Six products on the page, the rest taken off (2026-12-05)
+
+- **The owner's word:** *"the freallyproducts.com page needs updated with the apps that are supposed to be on there
+  and not all 10, … "Freally OS", "Freally Teleprompt", "Freally Sourcerer", "Freally File Manager", "Freally
+  Capture" and "Freally Wavelyne" and that is it"* (and of Flipcopy, the same morning: *"just delete the site from
+  freallyproducts.com"*). The cards for MIDI Master, Flipcopy, Unloop, Handscore and Takelight are out of this page,
+  their strings out of the 18 languages, and their sites are no longer published (Freally Bugs' `publish.py`,
+  `RETIRED`). The site's history keeps them; nothing else was removed.
+- **Freally OS's card, new:** its icon `freally-os-icon.png` is the OS site's own 96-pixel icon (`favicon-96.png`
+  of `freally-os-site`), the owner's own Freally OS icon, cleared there; its line is the OS site's own sentence, in
+  the OS site's own 18 translations. **Cleared.**
+- **The words that counted the apps** ("ten apps", "six for making music") now say what is there: Freally Wavelyne,
+  four apps for the work around it, and Freally OS. Checked against the page itself.
