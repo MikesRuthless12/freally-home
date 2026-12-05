@@ -14,4 +14,4 @@ a fix's commit says what broke, why, and how it was fixed.
 
 ### Wavelyne is now Freally Wavelyne: every mention renamed (owner, 2026-12-01; the shared kits re-synced from Freally Bugs)
 
-`6dcec40`, 2026-12-01
+`a9d3086`, 2026-12-01
